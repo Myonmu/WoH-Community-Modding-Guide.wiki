@@ -37,3 +37,11 @@ The game will the load 8 random mysteries and apply them to Mystery Board/Custom
 `C:\Program Files (x86)\Steam\steamapps\common\WOH\language` (or elsewhere, depends where you installed Steam itself)
 
 Put the .jn files in there, and agree to overwrite. **Consider putting the original English translation somewhere else as backup in case something goes wrong.**
+
+# STEAM DECK
+
+On the Steam Deck, the root path for mods where the "custom" and "character" and "mystery" directories should go is: 
+
+`/home/deck/.local/share/Steam/steamapps/compatdata/913740/pfx/drive_c/users/steamuser/AppData/Local/wohgame`
+
+If you can't find it for some reason, I found it by running find `/home/deck -iname save.ito` on the `Konsole` terminal. Since it's the same directory where the save.ito file is.
