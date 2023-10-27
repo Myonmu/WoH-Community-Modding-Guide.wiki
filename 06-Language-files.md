@@ -26,7 +26,7 @@ The list can be found here: https://itch.io/t/488011/currently-supported-unicode
 
 The font iself supports many accented characters, and panstasz periodically updates the in-game sheet with new letters. For the most part, common Scandinavian and Romance umlauts/accented letters are supported.
 
-# .JN FILE LISTING AS OF 0.9.9d
+# .JN FILE LISTING AS OF 1.0g
 
 #### woh_addy.jn
 Home, City interface, Locations, student gossip lines (Schoolyard), Endgame (Lighthouse).
@@ -69,7 +69,7 @@ Home interface, Mailbox strings, Monument location strings, Mystery board, Mode 
 
 #### woh_ichi.jn
 
-A block of gibberish. In the middle, Eimi and Uchida Ally strings and T'Cithura and Kaibara Villagers dual-enemy strings.
+Several statuses and curses added in version 1.0, Yumiko character strings, Eimi and Uchida allies, Freakish Flood bosses, Medusa Metamorphosis boss, Noisy Nails bosses, text and mechanic strings for Zhectast and Eh-Żhal old gods.
 
 #### woh_mod.jn
 
@@ -77,11 +77,11 @@ Reward strings for custom events, kept separately from others for some reason
 
 #### woh_mys.jn
 
-Mysteries (intros, investigation blocks, ending panels etc, except Freakish Fable) and Endless mode intro.
+Mysteries (intros, investigation blocks, ending panels etc, except Freakish Fable, Medusa Metamorphosis, Noisy Nails, Thaumaturgy Teacher and Residential Recluse) and Endless mode intro.
 
 #### woh_ni.jn
 
-A larger block of numbers. Latter half contains Freakish Fable mystery.
+Mysteries (intros, investigation blocks, ending panels etc) not included in previous file; also Achievements added in version 1.0, and assorted strings pertaining to new mysteries and randomization options.
 
 #### woh_palette.jn
 
@@ -93,7 +93,7 @@ Perks, Treatments, Curses/Injuries, Town Statuses.
 
 #### woh_san.jn
 
-Juri Okusawa's character info and some 'teacher' strings related to ??. 
+uri Okusawa's character info, extra combat actions for Shiokawa School (Thaumaturgy Teacher mystery), Order Allies to Attack action strings, misc strings, and Seventh Curse log entries for dying allies
 
 #### woh_small.jn
 
@@ -109,8 +109,8 @@ Game interface, Main Menu, Extras Menu, New Game Menu, Difficulty Levels, Extra 
 
 #### woh_ver.jn
 
-Current (0.9.92) stable game version (not hotfixes) in-game pop-up above the main menu
+Current (1.0) stable game version (not hotfixes) in-game pop-up above the main menu
 
 #### woh_yon.jn
 
-Another block of numbers.
+Strings related to Residential Recluse mystery (unique events, boss descriptions, items, etc)
