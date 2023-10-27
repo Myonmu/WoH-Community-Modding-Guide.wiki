@@ -233,10 +233,14 @@ the 'prize' of the successful outcome. The value goes into winnumbera instructio
 - **funds**: will add X FNDs to Player's character. 
 - **item**: will add an ITEM to the Player character's inventory.
 - **itempool**: will add a random ITEM from the selected itempool to the Player character's inventory.
-- **curse**: will add a Curse status to Player's character. As of 0.9.14, the added Curse is randomly choosen by the game.
-- **spell**: will grant the Player's character a new Spell. As of 0.9.14, the added Spell is randomly choosen by the game, and not every spell in-game can be obtained this way.
-- **injury**: will add an Injury status to Player's character. As of 0.9.14, the added Injury is randomly choosen by the game.
-- **ally**: will add a new Ally to Player's character ally list. As of 0.9.14, the added Ally is randomly choosen by the game, and seems to exclude any of available Dogs (DOG, CAMP DOG, ATTACK DOG).
+- **curse**: will add a random Curse status to Player's character.
+- **curse_ex**: will add a specific Curse status to Player's character. Currently (1.0) there's a small display bug; the card graphic will be white (like spells, injuries, etc) instead of default black Curses have.
+- **spell**: will grant the Player's character a random Spell. 
+- **spell_ex**: will grant the Player's character a specific Spell.
+- **injury**: will add a random Injury status to Player's character.
+- **injury_ex**: will add a specific Injury status to Player's character.
+- **ally**: will add a random Ally to Player's character ally list. The list excludes any of available Dogs (DOG, CAMP DOG, ATTACK DOG) as well as Mystery/Character-specific allies (like KANA or AIKO'S FRIEND).
+- **ally_ex**: will add a specific Ally to Player's character ally list.
 - **trigger_event**: triggers another event. The path to the event must be written from the level of the .ito file itself, just like 'image'. Currently (0.9.84f) this can be used only as winrewarda= ; all others (failurea, and options 2 and 3 rewards) will fail to trigger other events.
 - **trigger_enemy**: triggers a combat encounter (school toilet -> toilet ghost is an example of this mechanic from base game). Same pathing logic as with 'trigger_event' and 'image'. Currently (0.9.84f) this can be used only as winrewarda= ; all others (failurea, and options 2 and 3 rewards) will fail to trigger the combat encounters.
 - **ending_trigger**: USED IN CUSTOM MYSTERIES. This will force the player to reach certain ending of the mystery.
@@ -252,6 +256,7 @@ the value of the thing given to player via 'winprizea' instruction.
 - **item**: valid value is the item's name. ITEMS MUST BE TYPED IN ALL CAPS AND WITHOUT ANY TYPOS; failure to do so will result in a 'broken' item that cannot be clicked (and therefore equipped, used, discarded, sold, etc etc). Refer to '03 item list' file for the list of available items.
 - **itempool**: valid value is itempool's name. Refer to '04 item pools' file to see what items belong to what itempool.
 - **curse/spell/injury/ally**: randomly chosen by the game, leave it blank: winnumbera=""
+- **curse_ex/spell_ex/injury_ex/ally_ex**: must be typed in ALL CAPS WITHOUT ANY TYPOS (just like items). Can be used to give not-yet-unlocked or even Character or Mystery-specific thingies!
 - **ending_trigger**: 0 for ending A, 1 for ending B, 2 for ending C.
 - **card_add**: CARD_AAA for the 1st custom mystery specific status card, CARD_BBB for 2nd custom mystery specific status card.
 
@@ -320,7 +325,7 @@ Similarly: extra_failnumberb, extra_failnumberc
 
 the value of extra_failprizea. Exact same settings as extra_winnumber instructions.
 
-### active
+### active (deprecated since 0.9.16)
 
 leave it at default value of active="1.000000" so that the game reads the custom event as 'enabled'. It will let the custom event to show-up in game. Note: When you disable this event in-game, the game chances active value to 0 and puts it on top of the file, making the game read the active state first and skip the event. 
 *Currently (0.9.16) this option is always 'on'.
