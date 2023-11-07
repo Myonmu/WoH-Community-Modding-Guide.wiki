@@ -46,8 +46,6 @@ On the Steam Deck, the root path for mods where the "custom" and "character" and
 
 If you can't find it for some reason, I found it by running find `/home/deck -iname save.ito` on the `Konsole` terminal. Since it's the same directory where the save.ito file is.
 
-Mac:
-
 # MAC
 
 For anyone also trying to get mods to work under the Mac steam version, The necessary path for the `custom/character/mystery` folders is not `/Users/[username]/Library/Application Support/Steam/steamapps/common/WOH`, but instead `/Users/[username]/Library/Application Support/com.panstasz.wohgame`. In other words, whether it's the steam version or not is irrelevant, what counts is the App ID (which is `com.panstasz.wohgame`).
