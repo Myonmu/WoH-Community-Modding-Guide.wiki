@@ -7,6 +7,7 @@ If you do not have either of the folders specified below, just make them.
 ## CUSTOM EVENTS, CUSTOM ENEMIES
 
 `C:\Users\yourusernamehere\AppData\Local\wohgame\custom`
+(if this folder does not exist, create it manually). Make sure it is **NOT** `wohgame\extra_content\custom` as the game does not read files from there.
 
 Put all events and enemies in there. Various .ito files should go there, art usually gets put into subfolders by the modders.
 
