@@ -105,11 +105,11 @@ anything from 1 to ??, the amount of health enemy has. If you do not include thi
 
 ### power #OPTIONAL 
 
-seems to be accepting any value from 0 to ??, the more power enemy has, the harder it is to hit it. If you do not include this in the file, the game will default enemy power to "10".
+any value (even negatives); the more power enemy has, the harder it is to hit it. If you do not include this in the file, the game will default enemy power to "10".
 
 ### damagevalue #OPTIONAL 
 
-seems to be accepting any value from 0 to ??, how much damage the enemy does each turn. If you do not include this in the file, the game will default this value to "1".
+any value (even negatives); how much damage the enemy does each turn. If you do not include this in the file, the game will default this value to "1".
 
 ### damagetype #OPTIONAL 
 
