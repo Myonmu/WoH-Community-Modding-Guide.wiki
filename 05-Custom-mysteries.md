@@ -128,8 +128,11 @@ name of the mystery's author; it will show under the Mystery's name in Custom My
 
 ### art
 
-icon that will be shown besides Mystery's name in Custom Mysteries Tab in-game (but not on Mystery Board). The icon is a .png with size of 31x31px. The file path is taken from the level of the mystery.ito, so consider putting it in a subfolder, for example 'mymystery/mymysteryicon.png'
-description: a short text description of the Mystery, it will be shown for the player when you move the cursor over the Mystery's title in Custom Mystery Tab in-game.
+icon that will be shown besides Mystery's name in Custom Mysteries Tab in-game (but not on Mystery Board). The icon is a .png with size of 31x31px. The file path is taken from the level of the mystery.ito, so consider putting it in a subfolder, for example 'mymystery\mymysteryicon.png'
+
+### description
+
+a short text description of the Mystery, it will be shown for the player when you move the cursor over the Mystery's title in Custom Mystery Tab in-game.
 
 ### custom_ui #OPTIONAL 
 
@@ -143,7 +146,7 @@ music theme OR custom music file used during investigation phase of the mystery
 
 music theme OR custom music file used during combat encounters of the mystery. The viable strings for this and mystery_sound are:
 
-- **path_to_file**: game will launch music from the set filepath; note that unlike other filepaths, this one does NOT include the mystery's folder, but has to be inside it. (simply: my_mystery_music.mp3, and not: my_mystery\my_mystery_music.mp3)
+- **path_to_file**: *path_to_file: game will launch music from the set filepath within the mystery folder (simply: my_mystery\my_mystery_music.ogg)
 - **computer**: melancholic tune with heavy cover in combat phase and rising 'noise' at the end. In vanilla WoH, used during Beckoning Bulletin and Peculiar Painting mysteries.
 - **demon**: low, droning tune that is used during Old God choice screen when setting up a new Customized Playthrough.
 - **forest**: slowly building up tune with heavy cover in combat phase. In vanilla WoH, used predominantly in forest mysteries (Freaky Feature, Fearful Festival etc), slowed down version is also present during Lighthouse climb (endgame).
@@ -223,7 +226,7 @@ the game will use the code below this bracket for Mystery Intro.
 
 ### art
 
-image that will be shown during Mystery's intro. The intro image is a .png with size of 218x207px. The game will use a rectangular 'window' to place the image in, rounding the corners a few pixels deep. The file path is taken from the level of the mystery.ito, so consider putting it in a subfolder, for example 'mymystery/myintro.png'
+image that will be shown during Mystery's intro. The intro image is a .png with size of 218x207px. The game will use a rectangular 'window' to place the image in, rounding the corners a few pixels deep. The file path is taken from the level of the mystery.ito, so consider putting it in a subfolder, for example 'mymystery\myintro.png'
 
 ### text_one
 
@@ -251,7 +254,7 @@ this string will be used on the 'ending location' button at the very end of myst
 
 ### background
 
-image specified here will be used as the background. The background image is a .png with size of 512x148px. The file path is taken from the level of the mystery.ito, so consider putting it in a subfolder, for example 'mymystery/mybackground.png'
+image specified here will be used as the background. The background image is a .png with size of 512x148px. The file path is taken from the level of the mystery.ito, so consider putting it in a subfolder, for example 'mymystery\mybackground.png'
 
 ### one_loc 
 
@@ -279,7 +282,7 @@ the text displayed above Locations panel, under the Doom meter. It will be shown
 
 (two_frc, thr_frc...)
 
-event defined here will be forced to show in-game, overriding any random event or enemy encounter. The file path starts FROM THE LEVEL OF GAME ITSELF, so if you put it in your own subfolder, the path should read: 'mystery/mymystery/myforcedevent.ito'. You cannot force events from the base game, or custom events from 'custom' folder. You can use this to give the player an event that changes the mystery's ending, for example, via 'ending_trigger' reward. Check file '02 ito file instructions and explanations' for extra info.
+event defined here will be forced to show in-game, overriding any random event or enemy encounter. The file path starts FROM THE LEVEL OF GAME ITSELF, so if you put it in your own subfolder, the path should read: 'mystery\mymystery\myforcedevent.ito'. You cannot force events from the base game, or custom events from 'custom' folder. You can use this to give the player an event that changes the mystery's ending, for example, via 'ending_trigger' reward. Check file '02 ito file instructions and explanations' for extra info.
 
 **How to implement a 'boss fight' with the current system: On last investigation, force an event that will trigger an enemy encounter, and set that encounter as inescapable (can_run="0") and with ending enforcement (ending="1")
 
@@ -290,7 +293,7 @@ end_title: will show up at the top-right of the ending screen. in base game, the
 
 ### end_img
 
-image specified here will be used as the image for left-half of the ending screen. The ending image is a .png with size of 227x277px. The file path is taken from the level of the mystery.ito, so consider putting it in a subfolder, for example 'mymystery/myending.png'
+image specified here will be used as the image for left-half of the ending screen. The ending image is a .png with size of 227x277px. The file path is taken from the level of the mystery.ito, so consider putting it in a subfolder, for example 'mymystery\myending.png'
 
 ### end_txta
 
